@@ -6919,7 +6919,7 @@
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
+          "onwardTicket": true,
           "proofOfFunds": false,
           "accommodation": false,
           "travelInsurance": {
@@ -6928,7 +6928,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For an ordinary visa-free visit of up to 30 days, hold a ticket back to the country of origin or onward to the next destination. Passport validity runs at least six months beyond the intended stay."
       },
       "transit": {
         "visaRequired": null,
@@ -6940,7 +6940,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:52.625763"
+      "lastUpdated": "2026-12-27",
+      "source": {
+        "url": "https://guangzhoupcg.dfa.gov.ph/images/Visa/EO408.pdf",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-27",
+        "pageSection": "Visa-Free Entry under E.O. 408",
+        "verificationPath": "Visa-Free Entry under E.O. 408 > opening paragraph and list entry 151 (Uzbekistan)",
+        "exactQuote": "return or onward-bound tickets",
+        "confidence": "verified",
+        "notes": "Tourist document requirements only. Other route fields have not been reverified."
+      }
     },
     {
       "to": {
